@@ -67,5 +67,3 @@ jobs:
           name: ZBOUJ-CITY-apk
           path: source/**/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
-concurrency:
-
